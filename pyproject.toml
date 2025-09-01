@@ -1,0 +1,3 @@
+[tool.poetry]
+name = "adaptive-regime-trader"
+version = "1.0.0"
