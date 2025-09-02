@@ -1,3 +1,31 @@
 [tool.poetry]
 name = "adaptive-regime-trader"
 version = "1.0.0"
+description = "Modular trading bot with sentiment, regime, and execution logic"
+authors = ["Michael <moodiembo@gmail.com>"]
+packages = [
+    { include = "src" }
+]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pandas = "^2.0"
+typer = "^0.9"
+streamlit = "^1.30"
+pyyaml = "^6.0"
+invoke = "^2.2"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.3"
+flake8 = "^6.1"
+mypy = "^1.8"
+isort = "^5.12"
+pytest = "^7.4"
+coverage = "^7.3"
+safety = "^2.3"
+pip-audit = "^2.6"
+pre-commit = "^3.6"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
